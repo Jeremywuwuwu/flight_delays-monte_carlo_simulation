@@ -8,6 +8,8 @@ The bootstrap tracks the observed frequency almost exactly while the parametric 
 ## Dataset
 Bureau of Transportation Statistics — On-Time Performance.
 
+The full January 2025 file covers 539,747 US flights and is too large to host here (243 MB), so this repository includes `airdelay_SEA_LAX.csv`, which keeps every original column for the 624 SEA→LAX flights. The full file can be downloaded from the BTS link under Reference.
+
 Filtered to a single route and cleaned:
 
 | Step | Result |
@@ -137,7 +139,7 @@ Techniques applied:
 | File | Contents |
 |---|---|
 | `montecarlo_simulation.ipynb` | Full pipeline: cleaning, distribution fitting, both simulations, and comparison |
-| `airdelay.csv` | Source data — BTS On-Time Performance |
+| `airdelay_SEA_LAX.csv` | Source data — BTS On-Time Performance, January 2025, SEA→LAX flights only |
 
 ## Reference
 Bureau of Transportation Statistics — Airline On-Time Performance Data.
